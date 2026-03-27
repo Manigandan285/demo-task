@@ -1,0 +1,13 @@
+{
+  "name": "auth-demo-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install-all": "npm --prefix backend install && npm --prefix frontend install",
+    "start": "npx concurrently \"npm --prefix backend start\" \"npm --prefix frontend run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
+  
